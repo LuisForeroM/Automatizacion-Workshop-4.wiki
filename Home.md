@@ -1,9 +1,5 @@
 # Workshop #4
-## Índice
-1. [Introducción](##introducción) 
-2. [Sección 1](#sección-1) 
-3. [Sección 2](#sección-2) 
-4. [Conclusión](#conclusión)
+
 ## 1. Introduccion
 Los requisitos presentados para el desarrollo del proyecto de un sistema de control mediante sensores para monitorear el nivel de un tanque industrial de fluidos químicos incluyen la necesidad de diseñar un indicador de nivel mediante LEDs.
 Principalmente con cinco indicadores, denotados de la siguiente manera:
@@ -59,7 +55,7 @@ Con las expresiones booleanas de cada una de las salidas, por medio de Proteus, 
 
 Una vez verificamos el correcto funcionamiento de nuestro circuito simulando con Proteus, procedemos con el siguiente paso del diseño.
 
-## Diseño diagramas de escalera
+## 2.2. Diseño diagramas de escalera
 
 Para desarrollar los diagramas de escalera, utilizamos Codesys. En el circuito lógico, las compuertas H1, H2, H3 y H4 son compuertas AND que verifican constantemente el estado de tres sensores: B1, B2 y B3. Conectamos los contactos que representan estos tres sensores en serie en el caso de las cuatro compuertas. La única variación entre ellas es que, según su expresión booleana, algunos contactos que estar negados.
 
