@@ -23,7 +23,8 @@ En el tanque el cual tenemos que controlar su nivel cuenta con tres sensores den
 ### 2.1. Diseño circuito lógico
 Para realizar el circuito logico podemos valernos de la logica combinacional para cada uno de los casos con la tabla de verdad que describe nuestras entradas y salidas, basandonos en el grafico que describe el comportamiento.
 
-![enter image description here](https://lh3.googleusercontent.com/pw/AP1GczM-AyGIHcbBxXlcx2GZpyRSm-wPpfwehtQ3c4yBtPrPvsLP6bj37uEvNvZYXyWRZ8iDa4iu_pSWdio4dWmMg_w4zTRc4T1wH9S1Ypm6ic44SegAGIEVMG_-TH44c35OV4m5Egm7KakMz06Ta_eoUJnklmYkcrz8CDuOjBx7VMVbc6Ii8-MEIS52DJW-0WlYEs7-RhxF93Ew_ZSMdjiTJiakURGZlkW6uPmOhaYhLiDahSKcYwXyBAluSI6EX-JsnMipVCa7G-x_eejAOnTb8Y0wo4OJYWHURKn5us8jcn4etdgboh7ZtpHOI8a39SgbD2VsZk-GQt1TEsmwsXBKt29mLZEHsPN_SQX6Ds6IGLHWqBy35-sgq40HugDNNYgy4BTJiQd_eTkhqovIHsx2xYsKUSOZ0ScqVRtWx4wtrUhZouwSm5kNJhLS_u6zZBWcAnJ249ClT5SYFEgL6or_tja14VBHzTWtEpVq3hLXOJuiU_ZMJZMn5Vg9f1rXTJaCzh4IvKJ5kX6iPmKCkpVQCz_DiOu4ahfwpBSIR4T1LkNFLkRcaYxNvtmWjDR-ZoHWlzss1G9iC3c--47-RUs5O-s26hKYrhKp34NKzaGeu8btKSOoDNPNjCPu2h5wr0mwsbmq9fzil11SuRlVuDuwZThYtVbbgjRaOIx-In4aKGm_AbxfRMvCB0s69holNlPRGMDC3cmhd8oUNUEkoKOj9l1c1XDjPjdCUB_8_ccPrqIhPie_QPfNRgYqSw28XLN0jSMpCLNykjm7RMakPLFZm2nWGcmJq3Su19fMGqisXTj2OBz16x_9Ffj3f_wo6at5KC-C00MJXVM3Ca60lFSi91yCaBzqm1DGEezRRjUC1LDd5P5SnPx98BtIkVnhugwkJTiCXWE3-SlUuqd8doC4G93M0ukwn3t7fKB_yugJ-6RaRUEx5hrDnXWsMFeMGk5X6LZ94eBDy9gd7lx6xjDwapAEkiiTMNPPCJVxhV-CKQezDuJAPLznnssLDzM50TLv57YrVw=w727-h278-s-no-gm?authuser=0)
+![Imagen Requisitos](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/Imagen_tanques.png)
+
 **Tabla de verdad**
 | B1 | B2 | B3 |    H1    |    H2    |    H3    |    H4    |    H5    |
 |----|----|----|----------|----------|----------|----------|----------|
@@ -51,3 +52,6 @@ $$H5=(\overline{B1}\cdot \overline{B2} \cdot B3) +(\overline{B1}\cdot B2 \cdot \
 $$H5=(\overline{B1}\cdot \overline{B2} )B3 +(\overline{B1}\cdot B2 \cdot) \overline{B3}+ (\overline{B1}\cdot B2 ) B3+ (B1 \cdot \overline{B2} )B3$$
 $$H5= (\overline{B1} \cdot B2)(\overline{B3} +B3) + (\overline{B2} \cdot B3)(\overline{B1}+B1)$$
 $$H5=(\overline{B1}\cdot B2)+(\overline{B2}\cdot B3)$$
+
+
+![](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/Workshop%234.SVG)
