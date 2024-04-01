@@ -73,7 +73,7 @@ Correspondiente a las expresiones booleanas obtenidas en pasos anteriores:
 
 
 
-Con respecto al LED H5, su expresion booleana se define como $[ H5 = (\overline{B1} \cdot B2) + (\overline{B2} \cdot B3)$
+Con respecto al LED H5, su expresion booleana se define como $H5 = (\overline{B1} \cdot B2) + (\overline{B2} \cdot B3)$
 Esta expresión representa una operación OR entre dos operaciones AND. Es decir, \( H5 \) es el resultado de sumar lógicamente dos condiciones, donde cada condición se forma mediante la combinación de dos variables mediante una operación AND, esto se traduce en el diagrama de escalera en dos contactos en serie formando una compuerta AND y otros dos contactos formando la otra compuerta AND, esto en paralelo con el fin de hacer una compuerta OR.
 
 ![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/assets/81889464/4b436c18-30fc-47f2-bacc-a1898fb18536)
