@@ -57,6 +57,33 @@ Con las expresiones booleanas de cada una de las salidas, por medio de Proteus, 
 
 ![](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/Workshop%234.SVG)
 
+Una vez verificamos el correcto funcionamiento de nuestro circuito simulando con Proteus, procedemos con el siguiente paso del diseño.
+
 ## Diseño diagramas de escalera
 
-Para el desarrollo de los diagramas de escalera, comenzamos con codesys, haciendo
+Para desarrollar los diagramas de escalera, utilizamos Codesys. En el circuito lógico, las compuertas H1, H2, H3 y H4 son compuertas AND que verifican constantemente el estado de tres sensores: B1, B2 y B3. Conectamos los contactos que representan estos tres sensores en serie en el caso de las cuatro compuertas. La única variación entre ellas es que, según su expresión booleana, algunos contactos que estar negados.
+
+Correspondiente a las expresiones booleanas obtenidas en pasos anteriores:
+
+ $$H4= \overline{B1} \cdot \overline{B2} \cdot \overline{B3}$$
+
+ $$H3 = B1 \cdot B2 \cdot B3$$
+
+ $$H2 = B1 \cdot \overline{B2} \cdot B3$$
+
+ $$H1 = B1 \cdot B2 \cdot \overline{B3}$$
+
+![Captura de pantalla 2024-03-31 215013](https://github.com/LuisForeroM/Automatizacion-Workshop-4/assets/81889464/a3bb8b4d-c784-401d-aef4-cae90051984a)
+
+
+
+Con respecto al LED H5, su expresion booleana se define como $[ H5 = (\overline{B1} \cdot B2) + (\overline{B2} \cdot B3)$
+Esta expresión representa una operación OR entre dos operaciones AND. Es decir, \( H5 \) es el resultado de sumar lógicamente dos condiciones, donde cada condición se forma mediante la combinación de dos variables mediante una operación AND, esto se traduce en el diagrama de escalera en dos contactos en serie formando una compuerta AND y otros dos contactos formando la otra compuerta AND, esto en paralelo con el fin de hacer una compuerta OR.
+
+![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/assets/81889464/4b436c18-30fc-47f2-bacc-a1898fb18536)
+
+ 
+
+ 
+
+
