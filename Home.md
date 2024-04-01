@@ -53,5 +53,10 @@ $$H5=(\overline{B1}\cdot \overline{B2} )B3 +(\overline{B1}\cdot B2 \cdot) \overl
 $$H5= (\overline{B1} \cdot B2)(\overline{B3} +B3) + (\overline{B2} \cdot B3)(\overline{B1}+B1)$$
 $$H5=(\overline{B1}\cdot B2)+(\overline{B2}\cdot B3)$$
 
+Con las expresiones booleanas de cada una de las salidas, por medio de Proteus, podemos obtener el siguiente circuito lógico:
 
 ![](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/Workshop%234.SVG)
+
+## Diseño diagramas de escalera
+
+Para el desarrollo de los diagramas de escalera, comenzamos con codesys, haciendo
