@@ -76,7 +76,10 @@ Esta expresión representa una operación OR entre dos operaciones AND. Es decir
 
 ![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/assets/81889464/4b436c18-30fc-47f2-bacc-a1898fb18536)
 
-### 2.3. Diagramas de circuito
+### 2.3. Diagrama del circuito físico
+El circuito fisico es relativamente sencillo. Consta de 5 leds conectados en su ánodo a los puertos 5, 6, 8, 12 y 13 de un Arduino uno que por programación equivalen a las respectivas salidas del programa H1, H2, H3, H4 y H5. Por otra parte, los ánodos de todos los leds se conectan al puerto tierra del Arduino. 
+
+Los puertos 2, 3 y 4 equivalen a las entradas o sensores B1, B2 y B3 respectivamente están conectados a botones y estos a su vez están conectados a la salida de 5V del Arduino para así imitar el comportamiento booleano de los sensores de nivel. 
 
 ![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/esquema_circuito_fisico.png)
 
