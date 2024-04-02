@@ -76,7 +76,9 @@ Esta expresión representa una operación OR entre dos operaciones AND. Es decir
 
 ![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/assets/81889464/4b436c18-30fc-47f2-bacc-a1898fb18536)
 
- 
+### 2.3. Diagramas de circuito
+
+![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/esquema_circuito_fisico.png)
 
  
 
