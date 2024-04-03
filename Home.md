@@ -83,6 +83,8 @@ Los puertos 2, 3 y 4 equivalen a las entradas o sensores B1, B2 y B3 respectivam
 
 ![image](https://github.com/LuisForeroM/Automatizacion-Workshop-4/blob/main/esquema_circuito_fisico.png)
 
- 
+## 3. Explicación en video
+
+[![](https://markdown-videos.deta.dev/youtube/olh2Gz1gk2I)](https://www.youtube.com/watch?v=olh2Gz1gk2I)
 
 
