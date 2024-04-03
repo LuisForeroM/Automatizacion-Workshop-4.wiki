@@ -85,6 +85,6 @@ Los puertos 2, 3 y 4 equivalen a las entradas o sensores B1, B2 y B3 respectivam
 
 ## 3. Explicación en video
 
-[![](https://markdown-videos.deta.dev/youtube/olh2Gz1gk2I)](https://www.youtube.com/watch?v=olh2Gz1gk2I)
+![[](https://markdown-videos.deta.dev/youtube/olh2Gz1gk2I)](https://www.youtube.com/watch?v=olh2Gz1gk2I)
 
 
